@@ -1,0 +1,7 @@
+.venv/
+data/
+__pycache__/
+~$*.xlsx
+output/*.pdf
+output/*.html
+scripts/_*.py
